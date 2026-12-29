@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "authors": [{ "name": "Miaoyww", "link": "https://github.com/Miaoyww" }],
+  "repository": "https://github.com/Miaoyww/nons-adapter-plex",
+  "descriptor": {
+    "source": "plex",
+    "displayName": "Plex",
+    "description": "连接 Plex Media Server，浏览音乐资料库、搜索并播放原始音频。",
+    "contractVersion": 3,
+    "platforms": ["plex"],
+    "loginMethods": [],
+    "capabilities": [
+      "search",
+      "browse",
+      "account",
+      "mediaLibrary",
+      "favorites",
+      "favoritesRead",
+      "playlistWrite",
+      "playbackReport"
+    ],
+    "shareLinkTemplates": {}
+  },
+  "connectionMethods": [{ "id": "token", "label": "访问令牌" }],
+  "permissions": {
+    "system": true,
+    "state": false,
+    "credentials": true
+  }
+}
